@@ -1,0 +1,206 @@
+{
+  "description": "Exact source bytes copied with portable destination names. Historical paths are provenance only; runtime imports none of the historical modules.",
+  "files": {
+    "d8/compatibility.json": {
+      "bytes": 8911,
+      "sha256": "1d7386bbc30529db9c533bcab706c218c20d818843ad41c5448647a432993f1e",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/compatibility_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "d8/low_commutors.json": {
+      "bytes": 127855,
+      "sha256": "41dcf91cce057af75736340b82122ffddbdb57946f547492cad4b03c2d72b806",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/low_rank_commutors_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "d8/model.json": {
+      "bytes": 29854,
+      "sha256": "091946497b5c7372b1b2f4b7a877fd0e271071cfb5e18a2f9698559f55c596d5",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/dn_model.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "d8/presentations.json": {
+      "bytes": 90793,
+      "sha256": "4e11f97d8443f0cef78a6065b9f71c0f03d1f471d9ee12a40965c42576897adb",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/friendly_presentations_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "d8/recursive_commutors.json": {
+      "bytes": 122115,
+      "sha256": "c70c3641b9bf3f77579fa36c8cec0d74499045a865bc79eddf2b41fb4cabc3ea",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/recursive_graded_commutors_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/catalog.json": {
+      "bytes": 114743,
+      "sha256": "9ebcc2a001a77608e60553b89b4bdaa2b8dd0442cabf2b5d4fb7922c39558f25",
+      "source_path": "history/sources/ordinary_T/agents/combinatorial/inherited_inputs/lattice_web_catalog.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/compatibility.json": {
+      "bytes": 20822,
+      "sha256": "d123905c13db54c97581d6f7e521f91e98fb675ef40504a2b38d1eda6fcfc672",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/compatibility_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/cubic_projectors.json": {
+      "bytes": 310601,
+      "sha256": "5f9a27fa0208b4bcf5396b00059b9c3428bb4b7162bb5d01b768aae8cdc8b2e3",
+      "source_path": "history/sources/ordinary_T/agents/combinatorial/degree_three_junction_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/exchanges.json": {
+      "bytes": 937087,
+      "sha256": "69c5692311a77f67882118c3feaa6367115fb9e7fd819db83b2aa58641c1fa2d",
+      "source_path": "history/sources/ordinary_T/agents/combinatorial/inherited_inputs/all_e8_exchanges.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/low_commutors.json": {
+      "bytes": 186301,
+      "sha256": "94614c1b6a36bc90cd675d23a8bf543362b94dfac105d05c5b5a609da2cffa77",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/low_rank_commutors_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/presentations.json": {
+      "bytes": 375191,
+      "sha256": "b5381735c6eb39d2235153ce772cd3c25cf39e43904d5bfedb2e574863fd359c",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/friendly_presentations_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "e8/recursive_commutors.json": {
+      "bytes": 363361,
+      "sha256": "434e8e24068e08bf6bdaa80fb3a015ed7fe29d15add792803597746f034cca84",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/recursive_graded_commutors_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/d8_assemblies.json": {
+      "bytes": 708367,
+      "sha256": "2b376922cd4e6384652a93dee09a48db8e66e9824aedf1f636b059b36ed8791d",
+      "source_path": "history/sources/quantum_E/agents/quantum_dn_closure/quantum_dn_assembly_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/e8_final.json": {
+      "bytes": 37064,
+      "sha256": "354a30afba7983a225725a7b7a93734febefb46a6a9681b4873aea5282504a8a",
+      "source_path": "history/sources/quantum_E/root/quantum_last_eight_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/e8_initial.json": {
+      "bytes": 4224591,
+      "sha256": "62e6cd6dc0d5facaef5e7daa5136fa8c901ea008ace631c76c0d793a74f1544b",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/quantum_ordered_search_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/e8_low.json": {
+      "bytes": 420843,
+      "sha256": "305aa1c5b1086674e099024d7b459dfb1f6968ac917f42315ac61d27f7753f03",
+      "source_path": "history/sources/quantum_E/agents/quantum_web_commutors/all_low_exchange_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/e8_recursive.json": {
+      "bytes": 1797919,
+      "sha256": "78426270f5eaac3bfeb4dee8775054a6670c247339755f99a737814270485884",
+      "source_path": "history/sources/quantum_E/root/quantum_recursive_graft_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "ordered/recursive_targets.json": {
+      "bytes": 1298092,
+      "sha256": "5a7c31b311339fee31af6c1a4901e8616bb50635629b8df8c523c0383e6f89e3",
+      "source_path": "history/sources/ordinary_T/agents/boundary_routing/recursive_local_graft_certificate.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "primary/cubic_terminal_evaluations.json": {
+      "bytes": 63683,
+      "sha256": "da79bb01f2aff5340d65a68094abc636f9f11a7086c28dcdb736d41bc42377bf",
+      "source_path": "history/sources/quantum_E/agents/quantum_ade_transport/quantum_cubic_terminal_test.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "primary/gl_primary_transcription.json": {
+      "bytes": 22445,
+      "sha256": "07069e9a54f333438644a99a1ba1118c55ada62bc7202702160786c23be7b964",
+      "source_path": "agents/gl_primary_transcription.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "terminals/raw_webs.json": {
+      "bytes": 2337346,
+      "sha256": "7e0cf8d8f72a697ab0f866d081b10139c889d3d9ed46412b50c9a21cb9430783",
+      "source_path": "history/sources/ordinary_T/agents/combinatorial/a2_nine_boundary_webs.json",
+      "transformation": "byte-for-byte copy"
+    },
+    "terminals/rotation_degrees.json": {
+      "bytes": 192639,
+      "sha256": "e401ddda7add5083bc78789a53d7a89bc1bd158bb16465ba2e9f99268299d918",
+      "source_path": "history/sources/quantum_E/agents/quantum_ade_transport/terminal_rotation_degrees.json",
+      "transformation": "byte-for-byte copy"
+    }
+  },
+  "format": 1,
+  "implementation_sources": {
+    "agents/certificate_cold_v2.sage": {
+      "bytes": 40006,
+      "sha256": "3189df7950e1e625be6433e241bead450f969d62b2b093c32c456bb6f72a142c"
+    },
+    "agents/frozen_links_check.sage": {
+      "bytes": 1732,
+      "sha256": "236a49cdde811168a6686987eae45e87c4cc903f895a5742cada06678147faca"
+    },
+    "agents/gl_primary_transcription_receipt.json": {
+      "bytes": 321,
+      "sha256": "484854732193dbd8b1f668541b22ef48149d9b5ea6fa6e7acd3ee057816e13dd"
+    },
+    "agents/gl_quadratic_primary_check.sage": {
+      "bytes": 2514,
+      "sha256": "20c576d942ef83bc3a2e1cb4e31c395cc571b3ea65906631828c5cc83c219c7e"
+    },
+    "agents/ordered_certificate_v3.sage": {
+      "bytes": 40144,
+      "sha256": "c3d9b8a75d10275802b79e4840d81d4e137df86c41be0ea031c410ec566dc493"
+    },
+    "history/sources/ordinary_T/agents/native_ad_bridge/d_family_probe.py": {
+      "bytes": 6354,
+      "sha256": "3ed0e08c5f1285bff8f40d1acb9f9ad94b1a4191f2fe9849e2a5c96811c05672"
+    },
+    "history/sources/ordinary_T/agents/native_ad_bridge/exceptional_frozen_links.py": {
+      "bytes": 3762,
+      "sha256": "9fd6989327f6576857372e813b66318710569b726e0f61af53bf846a27950ca3"
+    },
+    "history/sources/ordinary_T/root/d8_exact_seed_closure.py": {
+      "bytes": 3145,
+      "sha256": "e913d813f5c6dea549234f928a33b78f2ce5905b0dac08bdf2f658d6dbbf2b0b"
+    },
+    "history/sources/quantum_E/agents/quantum_dn_closure/verify_full_quantum_seeds.py": {
+      "bytes": 3159,
+      "sha256": "719fa2c3f4f01e5e737cdc85e656ec0039db6da821dde608475383b6e1c0bf15"
+    },
+    "history/sources/quantum_E/agents/quantum_web_commutors/verify_full_quantum_seeds.py": {
+      "bytes": 3957,
+      "sha256": "54afe688fbda4a67039421baddf3e996c9f0b344b1caae77ae53d2f458d7d9bf"
+    }
+  },
+  "packaged_implementations": {
+    "frozen_links.sage": {
+      "changes": "Use fresh audited model; preserve clique enumeration; cross-check direct full-seed frozen-link counts and vertex sets.",
+      "source": "agents/frozen_links_check.sage"
+    },
+    "ordered_exchanges.sage": {
+      "changes": "Portable data paths/output names; explicit aliases for embedded historical proof identifiers; optional fresh in-memory foundation sharing. Proof logic and 14 corruption cases unchanged.",
+      "source": "agents/ordered_certificate_v3.sage"
+    },
+    "primary_formulas.sage": {
+      "changes": "Portable callable/CLI wrapper; same 56 quadratic formulas; exact 24-formula/72-term transcription comparison added using the separately supplied primary transcription.",
+      "source": "agents/gl_quadratic_primary_check.sage"
+    },
+    "seed_closure.sage": {
+      "changes": "Reconstruct both full initial rectangles; no search imports; fresh model commutors; exact coordinate-polynomial distinctness; complete B and Lambda revisits and complete congruence comparisons.",
+      "source": "New shared standard-library implementation; earlier quantum E8/D8 and ordinary D8 closure algorithms listed in implementation_sources"
+    },
+    "terminal_oracle.sage": {
+      "changes": "Portable data paths and output names; reset per-run input hashes; core exact geometry/object/commutor mathematics unchanged.",
+      "source": "agents/certificate_cold_v2.sage"
+    },
+    "verify.sage": {
+      "changes": "Manifest validation and full pipeline with explicit runtime reporting; no earlier PASS receipt trusted.",
+      "source": "New orchestration"
+    }
+  }
+}

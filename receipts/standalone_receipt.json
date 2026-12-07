@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "embedded_archive_sha256": "da96703aa46041aefd90fd263bb005efd81607f0e57a37356f8b1233c3e3be26",
+  "single_file_sha256": "f855b4e1c7aad8a342be00d7d21adfeada8a3446fc89dd53a0ab7ccbab31ead7",
+  "path_normalization": {
+    "verify.sage": {
+      "original_sha256": "bcb1b5a82761d1a5780e61b2efa5f9543ba9aa391a6fc240d8fbf0255e8c4efa",
+      "executed_sha256": "f09410f9a3aba1e5ef608b6dc15b3a2e7299cadd7eb91224c69899d45b733bb2"
+    },
+    "terminal_oracle.sage": {
+      "original_sha256": "ac6b27b729c0eaa0a44f38b091051e0007acc4fa5aee53678175e877f7449ee0",
+      "executed_sha256": "913ce838651196a2348a9c97ba959688ddb8cab59b04c0667b5b2b73bf1b7470"
+    },
+    "primary_formulas.sage": {
+      "original_sha256": "262134500c22fe4baf66e6d0f4d3c8545f49b8d9eff8aa18c7da0a2207a1fed4",
+      "executed_sha256": "d59b9ac01e96e4a77b917832fe8c74c34878a01d8d09d7bf00c00a3a2368752f"
+    }
+  },
+  "seed_counts": {
+    "E8": 25080,
+    "D8": 9438
+  },
+  "receipt_sha256": {
+    "verification_receipt.json": "2f0c1068d4165e4614a1c74c10c22014212199aef2832212e114596d299c337b",
+    "frozen_link_connectivity_receipt.json": "ebc619776245278e5ae1fb72558209dd4c45afc2138691ff8b0b945b219c5c5d",
+    "adapter_receipt.json": "4170fb375f6dbab7bea6686e0a7a684185c0fdadf23b7e8e218b76d694918ee4"
+  }
+}

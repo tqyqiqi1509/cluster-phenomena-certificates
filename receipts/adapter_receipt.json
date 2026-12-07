@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "adapter_sha256": "7ca878f1e38e72ec9233c6adf349f2f5889bd388fc8475a8d77808a8f3d08b86",
+  "source": "code/seed_closure.sage",
+  "original_source_sha256": "d4c284c2bea2fec3ad94ef4bd6d55071c69ec00b161d86bba966166c7c092822",
+  "executed_source_sha256": "8425682d1fafd91e12fc2ebb1ca0b628c024df9908b147d894e50ae85d05e6ce",
+  "original_line": "    seen = {key: (matrix, lam)}",
+  "executed_line": "    seen = CompactSeedStore({key: (matrix, lam)})",
+  "memoization": "Terminal vector caches are cleared after the ordered, primary-formula, and seed-closure phases.",
+  "verification_receipt_sha256": "2f0c1068d4165e4614a1c74c10c22014212199aef2832212e114596d299c337b"
+}

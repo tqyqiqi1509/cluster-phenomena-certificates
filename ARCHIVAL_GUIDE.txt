@@ -1,0 +1,201 @@
+FINITE TERMINAL AND EXCHANGE CERTIFICATE: REPRODUCTION GUIDE
+==========================================================
+
+1. Run the entire package
+------------------------
+
+From the directory containing this file:
+
+    sage -python code/verify.sage
+
+The files have a .sage extension but contain ordinary Python. The complete
+verification requires only Python 3.10 or newer and its standard library.
+No Sage-specific library, NumPy, SymPy, historical search module, internet
+connection, evaluation fingerprint, or external executable is required.
+The equivalent command is:
+
+    python3 code/verify.sage
+
+All default input and output paths are relative to the entry script, not to
+the current working directory. Copy this entire directory, retaining code/
+and data/, to any location. An absolute invocation also works:
+
+    sage -python /path/to/supplement/code/verify.sage
+
+The output is verification_receipt.json beside this README. A different
+destination can be selected with --output /path/to/receipt.json. The optional
+--sources argument selects a copy of the packaged data/ directory; it does
+not refer to the historical research tree. A failing check exits nonzero
+and writes a FAIL receipt with the exception and completed stages.
+
+The supplied receipt records the actual interpreter, Python version, command
+arguments, working directory, package location, input hashes, script hashes,
+and elapsed time. A suggested sage -python command or the .sage suffix does
+not establish that Sage was executed. The packaging test used CPython; Sage
+was not installed in that environment. The receipt is the execution record.
+
+2. Package contents and provenance
+---------------------------------
+
+code/verify.sage
+    Single entry point. Verifies the data manifest, reconstructs the terminal
+    models once, and passes those same fresh objects to the state-level
+    checkers. The small D links are reconstructed independently from the
+    audited catalogue input. All checks run; there is no option to accept
+    a saved PASS.
+
+code/terminal_oracle.sage
+    Reconstructs all 42 tableau-indexed raw nine-boundary graphs, exact
+    rational embeddings and rotation systems, all 12,816 proper colorings,
+    pair connectivities and doubled rotation degrees. Identifies the
+    quadratic/cubic objects and rebuilds all compatible commutation shifts.
+    Public API: build_audited_models(data_directory) returns (models, report).
+
+code/ordered_exchanges.sage
+    Validates ordered low gates, I/J assemblies, compatible occurrence
+    transports, physical-label insertion records, signed lower-rank
+    dependencies and complete coverage in both actual source orders.
+    Runs 14 deliberate certificate corruptions and requires their rejection
+    for the stated reason. Embedded historical proof identifiers are mapped
+    to the new filenames; they are never used as historical filesystem paths.
+
+code/primary_formulas.sage
+    Compares the supplied primary-source transcription of all 24 cubic
+    formulas, retaining the order of all 72 terms and their three minors,
+    with the cubic formulas evaluated by the terminal oracle. Independently
+    evaluates the 56 X_q/Y_q quadratic formulas against the identified Q
+    objects. The convention is q_GL = q^(-1), with doubled physical degrees.
+
+code/seed_closure.sage
+    A shared exact breadth-first traversal for E8 and D8. It reconstructs the
+    complete initial rectangular exchange matrices and checks all initial
+    literal Plucker labels. It also expands the catalog determinant products
+    in independent 3-by-N matrix entries over Z and checks that the objects,
+    including all frozen variables, are nonzero and pairwise distinct.
+
+code/frozen_links.sage
+    Independently counts the E7/E6 rank cliques in the verified E8
+    compatibility graph, then compares both their vertex sets and their
+    counts with the E8 seeds actually visited with the stated variables
+    fixed. This comparison does not substitute a saved cluster-count field.
+
+code/dn_links.sage
+    Independently reconstructs the full rectangular matrix, freezes the extra
+    D8 first-row directions, and traverses the D4/D5/D6 links with all 22
+    original rows. It compares their exact variable sets with the P/Q pairing
+    and C multiset/terminal lists stated in the paper. The resulting counts
+    are 50/182/672 clusters and 16/25/36 mutable variables.
+
+data/manifest.json
+    SHA256, byte count, original source path and copy method for each of the
+    22 necessary JSON inputs, plus the hashes of the earlier implementations
+    from which this package was derived. Every input is a byte-for-byte copy;
+    only its destination name changed. Historical paths are provenance
+    metadata, not runtime dependencies. No historical Python module is
+    shipped or imported. The manifest verifies identity, not authenticity
+    against an external signed archive.
+
+data/terminals/, data/e8/, data/d8/, data/ordered/, data/primary/
+    Renamed certificate inputs. Some original files contain auxiliary saved
+    counts or success fields; those fields do not replace the computations
+    described here. Files are retained intact to preserve source hashes.
+
+3. What the seed closure checks
+------------------------------
+
+There are eight mutable variables in each enumerated seed. The E8 extended
+matrix has 16 rows (eight frozen); the D8 matrix has 22 rows (14 frozen).
+Rows that are initially zero are retained. Frozen variables are never set
+equal to 1 or dropped from the matrix or the commutation table.
+
+For each current variable and each mutation direction, the two complete
+positive/negative column monomials are reconstructed with their integer
+multiplicities. The pair of monomials and the current variable must select
+exactly one proved exchange and exactly one replacement variable. Every
+catalog exchange must be used by the completed traversal.
+
+The rectangular matrix is mutated by the usual integer matrix formula.
+The seed key is the sorted tuple of mutable IDs. The rows and columns are
+reordered consistently; frozen rows keep their fixed order. Every revisit
+must reproduce every entry of the full extended matrix. This uses neither
+tropical labels nor numeric evaluations to identify the replacement.
+
+The terminal API stores doubled commutation exponents. Their evenness is
+checked before dividing by two. At every seed, all entries of
+
+    B^T Lambda = -2 (I | 0)
+
+are checked, including the frozen columns of the product. Here the stored
+exchange matrix is the negative of the manuscript's exchange matrix; the
+corresponding manuscript equation has diagonal +2. The finite-verification
+section explains the same conversion. On every directed
+mutation, the complete congruence E^T Lambda E is computed, where E is the
+identity except E_kk = -1 and E_ik = [b_ik]_+ for i != k. Both matrix
+multiplications are performed and the diagonal is computed. Every entry of
+the result, including frozen/frozen entries, is compared to the independent
+commutor table at the replacement seed. Every canonical revisit additionally
+compares the complete Lambda matrix to the one already stored for that seed.
+
+The mutation-entry count below counts the independent off-diagonal entries
+in the changed row: one per other row, per directed mutation. The receipt
+also reports the number of complete matrix comparisons and the number of
+full matrix entries compared; these are distinct counters.
+
+Expected exact results:
+
+    Type  Clusters  Directed mutations  Exchanges  Changed-row Lambda checks
+    E8      25,080             200,640      3,120                  3,009,600
+    D8       9,438              75,504        840                  1,585,584
+
+Both actual source orders are verified for each exchange: 6,240 ordered
+requirements for E8 and 1,680 for D8. Mutable compatibility pairs are
+recomputed from all visited seeds and must equal the supplied domain exactly.
+
+Frozen E8 links:
+
+    E7: fixed mutable ID 7;    70 mutable variables, 4,160 clusters.
+    E6: fixed IDs 7 and 3;     42 mutable variables,   833 clusters.
+
+The receipt includes the literal Plucker labels, the complete initial
+matrices, exchange-use multiplicities, revisit counts and deterministic
+SHA256 digests of the canonical full-seed streams.
+
+4. Mathematical and execution boundaries
+---------------------------------------
+
+These programs establish the finite statements they explicitly check.
+They do not turn a finite calculation into an arbitrary-network theorem.
+
+Terminal completeness uses Tymoczko, arXiv:1005.4724, Sections 2.1 and 3.1
+and Theorem 4.9. The algorithms verify the finite realization and exact
+geometry of those terminals; the theorem itself is a mathematical input.
+
+The primary formula source is Grabowski--Launois, arXiv:0912.4397v1,
+Section 3.2.2 and Table 2:
+
+    https://arxiv.org/html/0912.4397v1
+
+The supplied primary transcription has its own provenance fields and hash.
+This offline replay checks its equality with the evaluated cubic input and
+the stated finite consequences. It does not retrieve or independently
+transcribe the publication again.
+
+The exact seed traversal closes the finite compatibility-domain assumption
+used by the terminal and ordered checkers. It checks that every catalog
+exchange occurs and that no outgoing mutation is missing from the complete
+enumerated graph. The proofs of the local ordered gates are supplied and
+verified separately before that traversal.
+
+Arbitrary-network reduction-history lifting, finite-complement elimination,
+universal physical-label insertion lifting, and all-rank D_n ear compression
+remain separate mathematical obligations. This package does not claim to
+verify them by checking E8/D8, nor does it infer a universal positive state
+map merely from equality of coordinate polynomials. The polynomial expansion
+in seed_closure.sage is used only to check that the finite object IDs are
+distinct and that the initial objects have the stated literal labels.
+
+The first complete package was replayed after copying it to a new temporary
+directory. After the workspace reset, the restored package was replayed from
+a different current working directory, and the added D4/D5/D6 check was then
+included in a new full run. The current receipt records that actual CPython
+run. The Sage command is a compatible reproduction command.

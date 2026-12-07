@@ -1,0 +1,92 @@
+Writing receipts to /tmp/cluster-cert.9dk75gfU/certificate-results-5l8pdt0n
+Compact storage adapter: single in-memory replacement
+PASS package integrity: 22 data files
+PASS terminal oracle: 42 graphs, 12816 colorings; all objects and compatible commutors rebuilt
+PASS raw foundation: freshly reconstructed terminals, objects and lambda tables
+PASS E8: 2538 I/J records; 3120 actual exchanges in both orders
+PASS D8: 126 I/J records; 376 verified insertions; 840 actual exchanges in both orders
+PASS mutation rejection: 14 forged inputs rejected for the intended reasons
+PASS primary formulas: 24 cubic transcriptions / 72 ordered terms; 56 quadratic projectors
+PROGRESS E8 5000 seeds checked; 9042 discovered
+PROGRESS E8 10000 seeds checked; 15383 discovered
+PROGRESS E8 15000 seeds checked; 20042 discovered
+PROGRESS E8 20000 seeds checked; 23376 discovered
+PROGRESS E8 25000 seeds checked; 25080 discovered
+PASS E8 25080 seeds; 200640 directed mutations; 3009600 changed-row lambda entries
+PROGRESS D8 5000 seeds checked; 6982 discovered
+PASS D8 9438 seeds; 75504 directed mutations; 1585584 changed-row lambda entries
+PASS frozen links: E7 4160 seeds / 70 variables; E6 833 seeds / 42 variables
+PASS full-row D4/D5/D6 links and exact P/Q/C variable lists
+PASS complete finite-certificate replay; receipt: /tmp/cluster-cert.9dk75gfU/certificate-results-5l8pdt0n/verification_receipt.json
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-07T02:09:29.854267+00:00",
+  "executor": "/usr/bin/python3",
+  "python_version": "3.14.4",
+  "script_sha256": "7b28ff86bd48b7c5c70b06ad55ebee175b9fd966d9e2de92b2d8effc867672b7",
+  "input_sha256": {
+    "e8/catalog.json": "9ebcc2a001a77608e60553b89b4bdaa2b8dd0442cabf2b5d4fb7922c39558f25",
+    "e8/compatibility.json": "d123905c13db54c97581d6f7e521f91e98fb675ef40504a2b38d1eda6fcfc672"
+  },
+  "scope": "Uses the exact E8 compatibility graph reproduced by the full certificate.",
+  "E7": {
+    "frozen_ids": [
+      7
+    ],
+    "frozen_pluckers": [
+      [
+        1,
+        6,
+        7
+      ]
+    ],
+    "retained_initial_cluster_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rank": 7,
+    "mutable_variables": 70,
+    "rank_cliques": 4160,
+    "codimension_one_faces": 14560,
+    "extensions_per_codimension_one_face": 2,
+    "rank_cliques_reached_from_initial": 4160
+  },
+  "E6": {
+    "frozen_ids": [
+      7,
+      3
+    ],
+    "frozen_pluckers": [
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "retained_initial_cluster_ids": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "rank": 6,
+    "mutable_variables": 42,
+    "rank_cliques": 833,
+    "codimension_one_faces": 2499,
+    "extensions_per_codimension_one_face": 2,
+    "rank_cliques_reached_from_initial": 833
+  }
+}
+PASS: full replay and independent frozen-link connectivity check.
